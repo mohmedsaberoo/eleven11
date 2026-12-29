@@ -2,7 +2,7 @@ import {useCallback,useEffect,useLayoutEffect,useRef,useState} from 'react'
 import {MSG,useLang,useT} from '../i18n'
 import {store} from '../store'
 
-const LINKS=[['home','n1','HOME'],['about','n2','ABOUT'],['expertise','n3','EXPERTISE'],['skills','n4','SKILLS'],['credentials','n5','CREDENTIALS'],['journey','n8','JOURNEY'],['training','n6','TRAINING'],['contact','n7','CONTACT']]
+const LINKS=[['home','n1','HOME'],['about','n2','ABOUT'],['expertise','n3','EXPERTISE'],['skills','n4','SKILLS'],['credentials','n5','CERTIFICATIONS'],['journey','n8','PROJECTS'],['training','n6','LEARNING'],['contact','n7','CONTACT']]
 
 export default function Nav(){
   const {lang,setLang}=useLang(),tt=useT()

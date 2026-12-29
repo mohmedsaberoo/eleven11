@@ -1,18 +1,21 @@
-import {memo} from 'react'
-import {useState} from 'react'
+import {memo,useState} from 'react'
 import {T} from '../i18n'
 import {store} from '../store'
 
-const SK=[['Network Security','Web Security','Ethical Hacking Fundamentals','Vulnerability Assessment','Cryptography','Reverse Engineering Fundamentals','Security Analysis'],['TryHackMe','Wireshark','Linux','Nmap','Burp Suite'],['Python','HTML','CSS','JavaScript','Figma','UI/UX Design']]
-const TABS=[['s1','CYBERSECURITY'],['s2','TOOLS & PLATFORMS'],['s3','DEVELOPMENT & DESIGN']]
+const SK=[
+  ['Python','Rust','Go'],
+  ['Linux','Operating Systems Analysis','Linux Kernel Analysis'],
+  ['AI Model Security','AI Red Teaming','LLM Security','IoT Security','Smart Systems Pentesting','Ethical Hacking','Vulnerability Research']
+]
+const TABS=[['s1','PROGRAMMING LANGUAGES'],['s2','SYSTEMS & ANALYSIS'],['s3','SECURITY FOCUS']]
 
 function Skills(){
   const [tab,setTab]=useState(0)
   const pick=i=>{setTab(i);store.tab=i}
   return (
     <section id="skills">
-      <T as="h2" k="s_h" className="rv">THE CYBER CORE.</T>
-      <T as="p" k="s_hint" className="hint mono">SELECT A CATEGORY TO ACTIVATE ITS RING</T>
+      <T as="h2" k="s_h" className="rv">THE TECHNICAL CORE.</T>
+      <T as="p" k="s_hint" className="hint mono">SELECT A CATEGORY TO EXPLORE</T>
       <div className="tabs" role="tablist">
         {TABS.map(([k,en],i)=><T key={k} as="button" k={k} className="btn" role="tab" aria-selected={tab===i} onClick={()=>pick(i)}>{en}</T>)}
       </div>
